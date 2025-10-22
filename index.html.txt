@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>You Have Been Quished</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Arial, sans-serif; background:#f6f8fb; color:#111; padding:40px; }
+    .card { max-width:720px; margin:30px auto; background:#fff; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.08); padding:28px; }
+    h1 { margin-top:0; color:#d9534f; }
+    p.lead { font-size:1.05rem; }
+    .example { margin-top:18px; padding:14px; background:#f0f4ff; border-left:4px solid #3b82f6; border-radius:6px; }
+    footer { margin-top:24px; font-size:0.9rem; color:#555; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>You Have Been Quished 😮</h1>
+    <p class="lead">This page is a demonstration of a QR-phishing (quishing) scenario. When attackers place QR codes in public places, they can redirect victims to phishing pages, tracking URLs, or malware downloads.</p>
+
+    <div class="example">
+      <strong>What just happened?</strong>
+      <p>If you scanned a QR code and arrived here, that QR code was acting like a clickable link. Attackers may use QR codes to disguise bad destinations. Always check the URL preview your phone shows before confirming anything.</p>
+    </div>
+
+    <h3>How to protect yourself</h3>
+    <ul>
+      <li>Verify the URL shown by your phone before you open it.</li>
+      <li>Don’t enter credentials on pages you didn’t expect to visit.</li>
+      <li>Use QR reader apps that show the full link and allow copy/paste (don’t automatically open unknown URLs).</li>
+    </ul>
+
+    <footer>
+      <strong>Teacher note:</strong> this page is safe for demonstration. Replace or remove this content for production.
+    </footer>
+  </div>
+</body>
+</html>
